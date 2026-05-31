@@ -1,0 +1,12 @@
+{
+  "name": "data-processor",
+  "version": "1.0.0",
+  "description": "Data processing utility for CSV, JSON, and text files",
+  "main": "index.js",
+  "scripts": {
+    "process": "node index.js"
+  },
+  "keywords": ["data", "processor", "csv", "json", "transform"],
+  "author": "waktuheureuy60",
+  "license": "BSD-3-Clause"
+}
